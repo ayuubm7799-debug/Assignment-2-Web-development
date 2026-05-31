@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Recommend - FoodFinder</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h2 class="logo">FoodFinder</h2>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="recommend.html" class="active">Recommend</a>
+      <a href="register.html">Register</a>
+      <a href="reservation.html">Reservation</a>
+    </div>
+  </nav>
+</header>
+
+<section>
+  <h1>Find Your Perfect Restaurant</h1>
+</section>
+
+<section class="form-section">
+
+  <label>Cuisine:</label>
+  <select id="cuisine">
+    <option value="italian">Italian</option>
+    <option value="japanese">Japanese</option>
+    <option value="fastfood">Fast Food</option>
+    <option value="indian">Indian</option>
+    <option value="cafe">Cafe</option>
+  </select>
+
+  <label>Budget:</label>
+  <select id="budget">
+    <option value="low">$</option>
+    <option value="medium">$$</option>
+    <option value="high">$$$+</option>
+  </select>
+
+  <label>Occasion:</label>
+  <select id="occasion">
+    <option value="casual">Casual</option>
+    <option value="family">Family</option>
+    <option value="business">Business</option>
+  </select>
+
+  <br><br>
+  <button onclick="recommendRestaurant()">Get Recommendation</button>
+
+</section>
+
+<section id="result"></section>
+
+<footer>
+  <p>FoodFinder</p>
+</footer>
+
+</body>
+</html>

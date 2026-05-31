@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - FoodFinder</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h2 class="logo">FoodFinder</h2>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="recommend.html">Recommend</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="reservation.html">Reservation</a>
+    </div>
+  </nav>
+</header>
+
+<section>
+  <h1>Create an Account</h1>
+</section>
+
+<section class="form-section">
+
+  <form onsubmit="return validateForm()">
+
+    <input type="text" id="name" placeholder="Full Name"><br>
+
+    <input type="email" id="email" placeholder="Email"><br>
+
+    <input type="password" id="password" placeholder="Password"><br>
+
+    <br>
+    <button type="submit">Register</button>
+
+  </form>
+
+  <p id="message"></p>
+
+</section>
+
+<footer>
+  <p>FoodFinder</p>
+</footer>
+
+</body>
+</html>

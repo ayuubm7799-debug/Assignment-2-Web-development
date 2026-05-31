@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservation - FoodFinder</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h2 class="logo">FoodFinder</h2>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="recommend.html">Recommend</a>
+      <a href="register.html">Register</a>
+      <a href="reservation.html" class="active">Reservation</a>
+    </div>
+  </nav>
+</header>
+
+<section>
+  <h1>Book a Table</h1>
+</section>
+
+<section class="form-section">
+
+  <form onsubmit="return makeReservation()">
+
+    <input type="text" id="resName" placeholder="Your Name"><br>
+
+    <input type="date" id="resDate"><br>
+
+    <input type="number" id="guests" placeholder="Number of Guests"><br>
+
+    <br>
+    <button type="submit">Reserve</button>
+
+  </form>
+
+  <p id="resMessage"></p>
+
+</section>
+
+<footer>
+  <p>FoodFinder</p>
+</footer>
+
+</body>
+</html>

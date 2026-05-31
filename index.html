@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <title>FoodFinder</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+
+<header>
+  <nav>
+    <h2 class="logo">FoodFinder</h2>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="recommend.html">Recommend</a>
+      <a href="register.html">Register</a>
+      <a href="reservation.html">Reservation</a>
+    </div>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <h1>Discover Your Next Dining Experience</h1>
+  <p>
+    FoodFinder helps you explore a wide range of restaurants, 
+    receive personalised recommendations, and reserve tables 
+    quickly and easily — all in one place.
+  </p>
+  <a href="restaurants.html" class="btn">Browse Restaurants</a>
+</section>
+
+
+<section class="about">
+  <h2>About Our Platform</h2>
+  <p>
+    FoodFinder is designed to make dining decisions simple and enjoyable. 
+    Whether you're planning a family dinner, a business meeting, or a casual 
+    outing with friends, our platform helps you find restaurants that match 
+    your preferences, budget, and occasion.
+  </p>
+</section>
+
+<section class="services">
+  <h2>What We Offer</h2>
+
+  <div class="service-box">
+    <h3>Restaurant Discovery</h3>
+    <p>
+      Browse a curated selection of restaurants with detailed information 
+      including cuisine, pricing, and signature dishes.
+    </p>
+  </div>
+
+  <div class="service-box">
+    <h3>Smart Recommendations</h3>
+    <p>
+      Get personalised restaurant suggestions based on your dietary needs, 
+      budget, and dining purpose.
+    </p>
+  </div>
+
+  <div class="service-box">
+    <h3>Easy Reservations</h3>
+    <p>
+      Secure your table in just a few steps with our simple and efficient 
+      reservation system.
+    </p>
+  </div>
+
+</section>
+
+
+<section class="users">
+  <h2>Who Is This For?</h2>
+  <ul>
+    <li>Families looking for comfortable dining options</li>
+    <li>Couples planning special nights out</li>
+    <li>Professionals arranging business meals</li>
+    <li>Tourists exploring new food experiences</li>
+  </ul>
+</section>
+
+
+<section class="image-section">
+  <h2>Experience Dining Like Never Before</h2>
+  <img src="images/restaurant1.jpg" alt="Restaurant dining experience">
+</section>
+<div id="popup" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closePopup()">&times;</span>
+    <p id="popup-text"></p>
+  </div>
+</div>
+<div class="card">
+  <img src="images/restaurant3.jpg" alt="Burger">
+  <h3>Burger Place</h3>
+  <p>Best burgers in town</p>
+  <button onclick="showPopup('Burger Place')">View</button>
+</div>
+
+
+<footer>
+  <p> FoodFinder</p>
+</footer>
+
+</body>
+</html>
